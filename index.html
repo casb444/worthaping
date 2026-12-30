@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css">
+<title>Worthaping: only what’s worth a ping</title>
+<meta name="description" content="A small character on your Mac that watches your notifications and speaks up only when one matters. Free beta."></head><body class="front">
+<header class="bar"><nav aria-label="Page"><a class="name" href="#top">Worthaping</a><a href="#try">Try it</a><a href="#install">Install</a><a href="help.html">Help</a></nav>
+<div class="ends"><button class="pause" type="button" aria-label="Pause movement"></button><a class="small" href="https://github.com/casb444/worthaping/releases/download/v0.5.0/Worthaping-0.5.0.dmg">Download</a></div></header>
+<div class="notch-live" aria-hidden="true"><canvas></canvas><div><b></b><span></span></div></div>
+<main id="top">
+<div class="tale"><div class="sheet" aria-hidden="true"><div class="sky"></div><canvas class="paper"></canvas><noscript><img src="img/fold.png" alt=""></noscript></div>
+<div class="steps">
+<section class="hero" data-fold="crane"><h1>Only what’s worth a ping.</h1><p>A small character on your Mac checks your notifications and brings you the one that matters.</p>
+<a class="get" href="https://github.com/casb444/worthaping/releases/download/v0.5.0/Worthaping-0.5.0.dmg">Download the free beta</a><small>macOS 14 or later. <a href="help.html#needs">What works where</a></small></section>
+<section data-fold="star"><h2>You make the rules.</h2><p>In plain words.</p>
+<ul class="rules"><li><b>Mum or Sam</b><i class="now">Interrupt me</i></li><li><b>Invoices from Priya</b><i>Show an alert</i></li><li><b>Mail in the evening</b><i>Keep for later</i></li><li><b>Flash sales</b><i class="off">Ignore</i></li></ul></section>
+<section data-fold="lotus" data-say="Dentist" data-line="Today at 3:00 PM, in one hour"><h2>Just say it.</h2>
+<div class="say done"><p class="typed" data-words="dentist Friday at 3pm, an hour before">dentist Friday at 3pm, an hour before</p><ul><li>Dentist</li><li>Friday, 3:00 PM</li><li>Reminder at 2:00 PM</li></ul></div></section>
+<section data-fold="concertina" data-say="Night train across the plain" data-line="Slow Rails"><h2>It plays along.</h2><p>Your music, your files and your next call are one click away.</p></section>
+<section data-fold="boat" data-say="Quiet until 3:00 PM" data-line="The rest can wait"><h2>And it knows when to be quiet.</h2><p>For an hour, or until tomorrow.</p></section>
+</div></div>
+
+<section id="try" class="wide"><h2>Try it on.</h2>
+<form class="try" autocomplete="off"><div class="stage" data-place="notch"><div class="scene" aria-hidden="true"><i class="notch"></i><img class="card" src="try/card-modern-notch.png" alt="" width="340" height="97"><b class="who"></b></div><p class="says" aria-live="polite">Click the character for your files, what’s next and what you missed.</p></div>
+<div class="picks">
+<fieldset><legend>Theme</legend><label><input type="radio" name="theme" value="modern" checked><span>Modern</span></label><label><input type="radio" name="theme" value="pebble"><span>Pebble</span></label><label><input type="radio" name="theme" value="postcard"><span>Postcard</span></label><label><input type="radio" name="theme" value="neon"><span>Neon</span></label></fieldset>
+<fieldset><legend>Place</legend><label><input type="radio" name="place" value="notch" checked><span>Notch</span></label><label><input type="radio" name="place" value="desk"><span>Desktop</span></label></fieldset>
+<fieldset><legend>Moment</legend><label><input type="radio" name="moment" value="idle" checked><span>You click</span></label><label><input type="radio" name="moment" value="alert"><span>Sam writes</span></label><label><input type="radio" name="moment" value="music"><span>Music plays</span></label></fieldset>
+<fieldset><legend>Character</legend><label><input type="radio" name="who" value="fold" checked><span>Fold</span></label><label><input type="radio" name="who" value="mercer"><span>Mercer</span></label><label><input type="radio" name="who" value="rusk"><span>Rusk</span></label><label><input type="radio" name="who" value="own"><span>+ Yours</span></label></fieldset></div></form>
+<p class="own">Two characters come with it, and more are a click away. <b>Or bring your own:</b> draw one, start from a picture, or let an AI design it.</p>
+<noscript><style>.picks,.says,.pause{display:none}</style></noscript></section>
+
+<section id="reads" class="wide stays"><h2>What it reads stays on your Mac.</h2>
+<ul><li>No account</li><li>No tracking</li><li>You turn on each permission</li></ul>
+<p>Watching notifications needs Full Disk Access. That is a lot to allow, so the app uses it for the notification list only. Everything else works without it. <a href="help.html#reads">See exactly what it reads</a></p></section>
+
+<section id="install" class="wide install"><h2>Three steps to install.</h2><p>Apple hasn’t checked this beta, so macOS stops it once.</p>
+<ol><li><div class="shows" aria-hidden="true"><img src="img/icon.png" alt="" width="68" height="68"><s></s><u></u></div><h3>Drag it into Applications</h3></li>
+<li><div class="shows" aria-hidden="true"><div class="box"><b>“Worthaping” Not Opened</b><em>Move to Trash</em><em class="yes">Done</em></div></div><h3>Open it, then press Done</h3></li>
+<li><div class="shows" aria-hidden="true"><div class="box row"><b>“Worthaping” was blocked</b><em class="yes">Open Anyway</em></div></div><h3>Allow it in Privacy &amp; Security</h3><p>In System Settings, near the bottom.</p></li></ol>
+<div class="go"><a class="get" href="https://github.com/casb444/worthaping/releases/download/v0.5.0/Worthaping-0.5.0.dmg">Download the free beta</a><small>Version 0.5.0. It’s a beta, so don’t let it be the only thing that tells you about something you can’t miss. <a href="help.html">Steps in full, limits and removal</a></small></div></section>
+</main>
+<script src="paper.js" defer></script><script src="page.js" defer></script><script src="try.js" defer></script>
+<footer><div class="wrap"><p>Made by Arun Sabari Balaji. <a href="help.html">Help</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Beta terms</a> · <a href="mailto:arunsabaribalaji@gmail.com">Email</a></p>
+<p>Not affiliated with Apple, Anthropic or Spotify. Mac and macOS are trademarks of Apple Inc. The characters belong to Worthaping; please don’t reuse them. No cookies, no counting.</p></div></footer></body></html>

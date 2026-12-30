@@ -1,0 +1,26 @@
+name: Something is wrong
+description: Tell me what happened
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** Leave out what your notifications say, pictures that show them, backups and the app's data folder."
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "How can I make it happen?" }
+  - type: input
+    id: version
+    attributes: { label: Version, description: "Settings › About" }
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes: { label: "macOS version and Mac", placeholder: "26.7, MacBook Air M3" }
+    validations: { required: true }
+  - type: checkboxes
+    id: private
+    attributes:
+      label: One check
+      options: [{ label: "There is nothing private in this report", required: true }]
